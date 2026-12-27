@@ -44,5 +44,3 @@ If you try Professional Demo Apps OSS, I welcome reproducible bug reports, docum
 
 ---
 
-*Building in public, improving through real-world feedback, and keeping claims grounded in verified project results.*
-g bestfreeaitools-profile-README.md…]()
